@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Will You Be My Valentine?</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #ffe6ef;
+  color: #ff4f87;
+  text-align: center;
+}
+
+.section {
+  padding: 40px 20px;
+}
+
+.card {
+  background: #fff0f6;
+  border-radius: 20px;
+  padding: 25px;
+  margin: 25px auto;
+  max-width: 380px;
+  box-shadow: 0 10px 25px rgba(255,79,135,0.2);
+}
+
+h1, h2 {
+  margin-bottom: 15px;
+}
+
+.btn {
+  display: inline-block;
+  background: #ff4f87;
+  color: white;
+  padding: 14px 28px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.polaroid {
+  background: white;
+  padding: 12px;
+  border-radius: 15px;
+  margin: 20px auto;
+  max-width: 280px;
+}
+
+.polaroid img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.note {
+  font-style: italic;
+  margin-top: 10px;
+}
+
+.footer {
+  font-size: 14px;
+  color: #999;
+  margin-bottom: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- INTRO -->
+<div class="section">
+  <p>Hey, I have made something special for you…</p>
+  <h1>Will You Be<br>My Valentine? 💘</h1>
+
+  <div class="card">
+    <p>A little reminder of what this day feels like with you.</p>
+    <a href="#flowers" class="btn">Open This ✨</a>
+  </div>
+</div>
+
+<!-- FLOWERS -->
+<div id="flowers" class="section">
+  <div class="polaroid">
+    <img src="cat-gift.png" alt="Flowers & Gift">
+    <p class="note">Some extra flowers & a surprise gift 💝</p>
+  </div>
+
+  <a href="#letter" class="btn">Next ✨</a>
+</div>
+
+<!-- FINAL LETTER -->
+<div id="letter" class="section">
+  <h2>One Last Valentine Thought 💌</h2>
+
+  <div class="card" style="text-align:left;">
+    <p><strong>Hey Anjali,</strong></p>
+
+    <p>
+      This wasn’t about perfection, just honesty.  
+      I wanted you to feel appreciated today.
+    </p>
+
+    <p>
+      Whatever comes next, I’m glad this moment exists.
+    </p>
+  </div>
+
+  <a href="#note" class="btn">Seal It 💖</a>
+</div>
+
+<!-- VALENTINE NOTE -->
+<div id="note" class="section">
+  <h2>A Valentine Note 💌</h2>
+
+  <div class="card" style="text-align:left;">
+    <p><strong>Hey Anupriya,</strong></p>
+
+    <p>
+      I wanted to do something special today simply because you matter to me.
+      Valentine’s Day isn’t about grand gestures—it’s about choosing someone
+      in quiet moments.
+    </p>
+
+    <p>
+      No pressure, no expectations—just something sincere, from the heart.
+    </p>
+  </div>
+</div>
+
+<!-- RANDOM THOUGHTS -->
+<div class="section">
+  <h2>Some Random Thoughts 🩷</h2>
+
+  <div class="polaroid">
+    <img src="cats-us.png" alt="Us">
+    <p class="note">Us? 🥺</p>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+  Made with warmth, care & genuine feelings 🤍
+</div>
+
+</body>
+</html>
